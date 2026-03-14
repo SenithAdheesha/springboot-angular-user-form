@@ -1,0 +1,117 @@
+@media (max-width: 600px) {
+  form input {
+    width: 100%;
+  }
+
+  table {
+    width: 100%;
+  }
+}
+
+/* user.component.css */
+
+/* General layout */
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+form input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 200px;
+  transition: 0.2s;
+  margin-left: 10%;
+}
+
+form input:focus {
+  border-color: #2980b9;
+  outline: none;
+  box-shadow: 0 0 5px rgba(41, 128, 185, 0.5);
+}
+
+form button {
+  padding: 10px 20px;
+  background-color: #2980b9;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+form button:hover {
+  background-color: #1f6391;
+}
+
+/* Load Users Button */
+button {
+  margin: 10px auto;
+  display: block;
+}
+
+/* Table Styling */
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+table th, table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+table th {
+  background-color: #2980b9;
+  color: white;
+  font-weight: bold;
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+table tr:hover {
+  background-color: #dce6f1;
+  transition: 0.2s;
+}
+
+table button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+table button:hover {
+  opacity: 0.8;
+}
+
+table button:nth-child(1) { /* Edit button */
+  background-color: #f39c12;
+  color: white;
+}
+
+table button:nth-child(2) { /* Delete button */
+  background-color: #c0392b;
+  color: white;
+}

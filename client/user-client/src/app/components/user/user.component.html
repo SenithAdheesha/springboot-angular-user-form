@@ -1,0 +1,46 @@
+<h2>Add / Update User</h2>
+
+<form (ngSubmit)="saveUser()">
+
+  <input
+    type="number"
+    [(ngModel)]="user.id"
+    name="id"
+    placeholder="Enter ID"
+    required
+  >
+
+  <input
+    type="text"
+    [(ngModel)]="user.name"
+    name="name"
+    placeholder="Enter Name"
+    required
+  >
+
+  <button type="submit">{{ editing ? 'Update' : 'Add' }}</button>
+
+</form>
+
+<hr>
+
+<button (click)="loadUsers()">Refresh Table</button>
+
+<table border="1" *ngIf="users.length > 0" style="margin-top: 10px;">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Edit</th>
+      <th>Delete</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let u of users">
+      <td>{{ u.id }}</td>
+      <td>{{ u.name }}</td>
+      <td><button (click)="editUser(u)">Edit</button></td>
+      <td><button (click)="deleteUser(u)">Delete</button></td>
+    </tr>
+  </tbody>
+</table>
